@@ -79,47 +79,47 @@ Throughout this course, I used AI as a supplementary learning resource to unders
 
 ## Projects Completed in This Course
 
-### Project 1 – Chapter 1: Machine Learning Review
+### Project 1 Chapter 1: Machine Learning Review
 
 Reviewed fundamental machine learning concepts, supervised and unsupervised learning, machine learning challenges, and practical applications.<br>
 
-**File:** Module 1 Assignment Project 1.docx<br>
+**File:** Project 1 Chapter 1: Machine Learning Review.docx<br>
 
-### Project 2 – Chapter 3: Classification
+### Project 2 Chapter 3: Classification
 
 Explored classification algorithms, prediction performance, classification metrics, and model evaluation techniques.<br>
 
-**File:** Module 2 Assignment Project 2.ipynb<br>
+**File:** Project 2 Chapter 3: Classification.ipynb<br>
 
-### Project 3 – Chapter 5: Support Vector Machines
+### Project 3 Chapter 5: Support Vector Machines
 
 Explored Support Vector Machine algorithms, decision boundaries, feature scaling, and classification performance.<br>
 
-**File:** Module 3 Assignment Project 3.ipynb<br>
+**File:** Project 3 Chapter 5: Support Vector Machines.ipynb<br>
 
-### Project 4 – Chapter 6: Decision Trees
+### Project 4 Chapter 6: Decision Trees
 
 Examined Decision Tree algorithms, model training, prediction, and techniques for controlling model complexity.<br>
 
-**File:** Module 4 Assignment Project 4.ipynb<br>
+**File:** Project 4 Chapter 6: Decision Trees.ipynb<br>
 
-### Project 5 – Chapter 8: Dimensionality Reduction
+### Project 5 Chapter 8: Dimensionality Reduction
 
 Applied PCA and t-SNE to simplify high-dimensional datasets, visualize patterns, and understand information loss.<br>
 
-**File:** Module 5 Assignment Project 5.ipynb<br>
+**File:** Project 5 Chapter 8: Dimensionality Reduction.ipynb<br>
 
-### Project 6 – Chapter 10: Artificial Neural Networks
+### Project 6 Chapter 10: Artificial Neural Networks
 
 Developed and evaluated neural network models using TensorFlow and Keras while examining training accuracy, validation accuracy, and learning curves.<br>
 
-**File:** Module 6 Assignment Project 6.ipynb<br>
+**File:** Project 6 Chapter 10: Artificial Neural Networks.ipynb<br>
 
-### Project 7 – Chapter 16: Natural Language Processing
+### Project 7 Chapter 16: Natural Language Processing
 
 Explored text preprocessing, natural language processing, and automated SMS spam classification using machine learning techniques.<br>
 
-**File:** Module 7 Assignment Project 7.ipynb<br>
+**File:** Project 7 Chapter 16: Natural Language Processing.ipynb<br>
 
 ---
 
